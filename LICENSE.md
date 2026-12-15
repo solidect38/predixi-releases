@@ -10,4 +10,4 @@ This license covers the Predixi IO, Predixi WIS, Predixi MIS and Predixi Pulse d
 4. The apps include open source components (such as Electron and Chromium) under their own licenses; their license texts ship with each app.
 5. How the apps handle data is described in the privacy policy of each product's website.
 
-Contact: info@ewaverim.com
+Contact: https://solidelectron.com
